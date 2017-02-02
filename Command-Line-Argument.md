@@ -54,11 +54,11 @@ DESCRIPTION
                    
     --extract       If set then the zipped output file will be uncompressed in
                     the same directory after it has been created.  By default
-                    this option will be set if fastqc is run in non-interactive
+                    this option will be set if fastqt is run in non-interactive
                     mode.
                     
     -j --java       Provides the full path to the java binary you want to use to
-                    launch fastqc. If not supplied then java is assumed to be in
+                    launch fastqt. If not supplied then java is assumed to be in
                     your path.
                    
     --noextract     Do not uncompress the output file after creating it.  You
@@ -67,7 +67,7 @@ DESCRIPTION
                     
     --nogroup       Disable grouping of bases for reads >50bp. All reports will
                     show data for every base in the read.  WARNING: Using this
-                    option will cause fastqc to crash and burn if you use it on
+                    option will cause fastqt to crash and burn if you use it on
                     really long reads, and your plots may end up a ridiculous size.
                     You have been warned!
                     
