@@ -1,19 +1,19 @@
 Warning : this is a plan for the version 0.2 
 
-# Command Line Argument of FastQt
+# Command Line Argument of FastQC
 
 ```
-            FastQt 
+            FastQC 
 SYNOPSIS
 
-	fastqt seqfile1 seqfile2 .. seqfileN
+	fastqc seqfile1 seqfile2 .. seqfileN
 
-    fastqt [-o output dir] [--(no)extract] [-f fastq|bam|sam] 
+    fastqc [-o output dir] [--(no)extract] [-f fastq|bam|sam] 
            [-c contaminant file] seqfile1 .. seqfileN
 
 DESCRIPTION
 
-    FastQt reads a set of sequence files and produces from each one a quality
+    FastQC reads a set of sequence files and produces from each one a quality
     control report consisting of a number of different modules, each one of 
     which will help to identify a different potential type of problem in your
     data.
@@ -54,11 +54,11 @@ DESCRIPTION
                    
     --extract       If set then the zipped output file will be uncompressed in
                     the same directory after it has been created.  By default
-                    this option will be set if fastqt is run in non-interactive
+                    this option will be set if fastqc is run in non-interactive
                     mode.
                     
     -j --java       Provides the full path to the java binary you want to use to
-                    launch fastqt. If not supplied then java is assumed to be in
+                    launch fastqc. If not supplied then java is assumed to be in
                     your path.
                    
     --noextract     Do not uncompress the output file after creating it.  You
@@ -67,7 +67,7 @@ DESCRIPTION
                     
     --nogroup       Disable grouping of bases for reads >50bp. All reports will
                     show data for every base in the read.  WARNING: Using this
-                    option will cause fastqt to crash and burn if you use it on
+                    option will cause fastqc to crash and burn if you use it on
                     really long reads, and your plots may end up a ridiculous size.
                     You have been warned!
                     
