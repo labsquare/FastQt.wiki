@@ -1,6 +1,30 @@
 Warning : this is a plan for the version 0.2 
 
+# Command Line Argument of FastQt
+
+```
+Usage: ./fastqt [options] [files...]
+FastQt
+
+Options:
+  -h, --help               Displays this help.
+  -v, --version            Displays version information.
+  -o, --outdir <outdir>    Create all output files in the specified output
+                           directory. Please note that this directory must exist
+                           as the program will not create it.  If this option is
+                           not set then the output file for each sequence file
+                           is created in the same directory as the sequence file
+                           which was processed.
+  -t, --threads <threads>  Specifies the number of files which can be processed
+                           simultaneously. Use by default all avaible CPU
+
+Arguments:
+  files                    List of fastq files
+```
+
 # Command Line Argument of FastQC
+
+We want keep cli compatiblity with FastQC if it's possible
 
 ```
             FastQC 
